@@ -1,0 +1,38 @@
+# Build & distribution outputs
+build/
+out/
+dist/
+CMakeUserPresets.json
+
+# Third-party SDKs and prebuilt binaries (not redistributed in Git)
+third_party/
+
+# Compiled binaries & build artifacts
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.dll
+*.prm
+*.exe
+
+# Archives & logs
+*.zip
+*.7z
+*.tar.gz
+*.log
+*.tmp
+
+# Visual Studio / VS Code / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
