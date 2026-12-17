@@ -62,7 +62,9 @@
 
 ---
 
-## 快速开始：获取 SDK、编译与安装
+## 快速开始：直接安装或从源码编译
+
+> 如果不需要自行编译，可直接前往 [Releases](../../releases) 下载预编译的 Windows x64 安装包（`AudioBridge-v*-win64.zip`），解压后将 `AudioBridge` 文件夹复制到 `C:\Program Files\Adobe\Common\Plug-ins\7.0\MediaCore\` 并重启 Adobe 宿主软件即可。
 
 ### 1. 环境要求
 - Windows 10/11 (x64)
@@ -120,4 +122,6 @@ powershell -ExecutionPolicy Bypass -File scripts\uninstall.ps1
 2. **多声道（5.1 / 7.1）在时间轴中显示为单轨？**
    - Premiere Pro 的默认导入音轨映射由「编辑 -> 首选项 -> 时间轴 -> 默认音频轨道」控制；右键项目面板中的素材 ->「修改 -> 音频声道」可确认识别出的 5.1 / 7.1 通道标签。
 3. **关于开源协议**
-   - 本项目自动拉取的 FFmpeg 为 **LGPL Shared** 构建版本并以动态链接方式加载，便于遵守 LGPLv2.1+ 协议要求。
+   - **AudioBridge** 本身基于 [MIT License](LICENSE) 开源。
+   - 本项目自动拉取并发布的 FFmpeg 为 **LGPL Shared** 构建版本（来自 `BtbN/FFmpeg-Builds`），以延迟动态链接方式加载，遵守 **LGPLv3** 协议要求（详见发布包内 `ffmpeg\LICENSE.txt`）。
+   - **Adobe Premiere Pro C++ SDK** 头文件不包含在本仓库中，需按 Adobe 官方许可协议单独下载。
