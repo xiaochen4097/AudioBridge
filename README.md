@@ -1,5 +1,7 @@
 # AudioBridge — Adobe Premiere Pro / After Effects 原生多格式音频导入插件
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 **AudioBridge** 是一款基于 **Adobe MediaCore C++ Importer SDK (`.prm`)** 与 **FFmpeg (LGPL)** 构建的 Windows x64 原生音频导入插件。安装到 Adobe 共享 MediaCore 插件目录后，**Adobe Premiere Pro**、**Adobe After Effects** 与 **Adobe Media Encoder** 均可直接拖拽或 `Ctrl+I` 原生导入原本不支持的音频格式，**无需生成中间 WAV 转码文件**。
 
 ---
@@ -121,7 +123,7 @@ powershell -ExecutionPolicy Bypass -File scripts\uninstall.ps1
    - 若 Premiere 缓存了旧插件列表，可按住 `Shift` 启动 Premiere Pro 以触发重新扫描插件。
 2. **多声道（5.1 / 7.1）在时间轴中显示为单轨？**
    - Premiere Pro 的默认导入音轨映射由「编辑 -> 首选项 -> 时间轴 -> 默认音频轨道」控制；右键项目面板中的素材 ->「修改 -> 音频声道」可确认识别出的 5.1 / 7.1 通道标签。
-3. **关于开源协议**
-   - **AudioBridge** 本身基于 [MIT License](LICENSE) 开源。
+3. **关于许可协议**
+   - **AudioBridge** 本身采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 协议发布（[`LicenseRef-MITNC-1.0`](https://github.com/the-shop/mitnc)）。
    - 本项目自动拉取并发布的 FFmpeg 为 **LGPL Shared** 构建版本（来自 `BtbN/FFmpeg-Builds`），以延迟动态链接方式加载，遵守 **LGPLv3** 协议要求（详见发布包内 `ffmpeg\LICENSE.txt`）。
    - **Adobe Premiere Pro C++ SDK** 头文件不包含在本仓库中，需按 Adobe 官方许可协议单独下载。
